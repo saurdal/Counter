@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -23,6 +24,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.sp
 import com.example.counter.ui.theme.CounterTheme
@@ -55,7 +57,7 @@ fun Counter(modifier: Modifier = Modifier) {
 
         Button(onClick = {
             counterVal++
-        }) { Text(text = "Up") }
+        }) { Image(painterResource(android.R.drawable.arrow_up_float), "Up Arrow") }
         Text(
             text = counterVal.toString(),
             fontSize = 72.sp,
